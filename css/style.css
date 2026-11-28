@@ -1,3 +1,18 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 header{
     display: flex;
     flex-direction: row;
@@ -16,15 +31,17 @@ header{
     color: #123B5D;
     margin-left: 20px;
 }
-.baglantilar{
-    margin-left: 900px;
+.baglantilar {
+    margin-left: auto;
+    display: flex;
+    gap: 100px;
 }
 .baglantilar a{
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
     color: #123B5D;
     text-decoration: none;
-    margin-right: 50px;
+    margin-right: 5px;
     transition: 0.5s;
     display: inline-block;
     
@@ -105,7 +122,7 @@ header{
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
     text-align: center;
     padding-bottom: 10px;
-    transition: 0.5;
+    transition: transform 0.5s;
     
     
 }
@@ -170,5 +187,135 @@ header{
     margin: 0px;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
-    border-radius: 12px;
+    
+}
+
+
+/* TELEFON TASARIMI */
+@media screen and (max-width: 768px) {
+
+    /* HEADER VE MENÜ */
+    header {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        padding: 10px 18px;
+        margin-top: 10px;
+        gap: 8px;
+    }
+
+    .baslik img {
+        width: 65px;
+        margin-left: 0;
+    }
+
+    .yazi {
+        margin-left: 0;
+    }
+
+    .yazi h1 {
+        font-size: 23px;
+    }
+
+    .baglantilar {
+        width: 100%;
+        margin-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .baglantilar a {
+        font-size: 14px;
+        margin-right: 0;
+    }
+
+    .baglantilar a:hover {
+        transform: translateY(-3px);
+    }
+
+
+    /* ANA SAYFA KARŞILAMA ALANI */
+    .kart1 {
+        padding: 25px;
+        margin-top: 10px;
+    }
+
+    .kart1 p {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .kart1 span {
+        font-size: 16px;
+    }
+
+
+    /* ÖNE ÇIKAN TURLAR */
+    .one-cikan-turlar {
+        padding: 25px 12px;
+    }
+
+    .one-cikan-turlar h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .turlar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .tur-karti img {
+        height: 120px;
+    }
+
+    .tur-karti h3 {
+        font-size: 17px;
+        padding: 0 5px;
+    }
+
+    .tur-karti p {
+        font-size: 13px;
+        padding: 0 5px;
+    }
+
+    .tur-karti strong {
+        font-size: 16px;
+    }
+
+
+    /* NEDEN BİZİ TERCİH ETMELİSİNİZ */
+    .bilgikarti {
+        padding: 20px 12px;
+    }
+
+    .bilgi {
+        padding: 18px 10px;
+    }
+
+    .bilgi h2 {
+        font-size: 22px;
+    }
+
+    .nedenler {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .nedenler img {
+        width: 55px;
+    }
+
+    .nedenler strong {
+        font-size: 14px;
+    }
+
+
+    /* FOOTER */
+    .altb {
+        padding: 20px;
+        font-size: 13px;
+        text-align: center;
+    }
+
 }
