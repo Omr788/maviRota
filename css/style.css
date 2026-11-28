@@ -1,0 +1,174 @@
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 20px;
+    
+}
+
+.baslik img{
+    width: 100px;
+    margin-left: 50px;
+}
+.yazi{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #123B5D;
+    margin-left: 20px;
+}
+.baglantilar{
+    margin-left: 900px;
+}
+.baglantilar a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #123B5D;
+    text-decoration: none;
+    margin-right: 50px;
+    transition: 0.5s;
+    display: inline-block;
+    
+    text-shadow:2px 6px 5px rgba(0, 0, 0, 0.08) ;
+    
+    
+}
+.baglantilar a:hover{
+    color: #eec02a;
+    transform: translateY(-10px);
+}
+.kart1{
+    background-color: #F3F7FA;
+    border-radius: 8px;
+    padding: 50px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    box-shadow: 5px 10px 5px rgba(0, 0, 0, 0.08);
+}
+.kart1 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #123B5D;
+    font-size: 50px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+.kart1 span{
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.kart1 a{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color:#F3F7FA;
+    background-color: #123B5D;
+    padding: 10px;
+    border-radius: 8px;
+    transition: .5s;
+}
+.kart1 span{
+    font-size: 20px;
+}
+.kart1 a:hover{
+    background-color: #eec02a;
+}
+
+.one-cikan-turlar{
+    padding: 40px;
+    text-align: center;
+}
+.one-cikan-turlar h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    color: #123B5D;
+    margin-bottom: 30px;
+    
+}
+.turlar{
+    /*display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+
+
+}
+.tur-karti{
+    background-color: #F3F7FA;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    padding-bottom: 10px;
+    transition: 0.5;
+    
+    
+}
+.tur-karti img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+.tur-karti h3{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #123B5D;
+    margin-bottom: 0px;
+    font-size: 25px;
+    
+
+}
+.tur-karti p{
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.tur-karti strong{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #123B5D;
+    font-size: 20px;
+}
+.tur-karti:hover{
+    transform: translateY(-10px);
+}
+.bilgikarti{
+    padding: 40px;
+
+}
+.bilgi{
+    background-color: #F3F7FA;
+    border-radius: 12px;
+    text-align: center;
+    color: #123B5D;
+    padding: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.bilgi strong{
+    display: block;
+}
+.bilgi h2{
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.nedenler{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+.nedenler img{
+    width: 100px;
+}
+
+.altb{
+    background-color: #123B5D;
+    padding: 30px;
+    margin: 0px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 12px;
+}
