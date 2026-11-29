@@ -301,9 +301,9 @@ footer {
   display: grid;
   grid-template-columns: repeat(3,1fr);
   align-items: center;
+  width: 100%;
   gap: 50px;
-  
-  
+
 }
 .turlaR{
   padding: 50px;
@@ -332,9 +332,6 @@ footer {
   
   text-align: center;
   margin-bottom: 20px;
-
-  
-  
 }
 .fiyatlar h3{
   font-size: 30px;
@@ -350,6 +347,9 @@ footer {
   justify-content:space-evenly;
   align-items: center;
   flex-wrap: wrap;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 .tablo{
   margin-bottom: 20px;
@@ -357,7 +357,8 @@ footer {
 }
 table {
   width: 800px;
-  border-collapse: separate; /* Köşe yuvarlamanın çalışması için şarttır */
+  object-fit: cover;
+  border-collapse: collapse; /* Köşe yuvarlamanın çalışması için şarttır */
   border-spacing: 0;         /* Hücreler arasındaki boşlukları kapatır */
   border-radius: 12px;       /* Sadece tablonun dış köşelerini yuvarlatır */
   overflow: hidden;          /* İçerideki hücrelerin dış köşelerden taşmasını önler */
@@ -420,7 +421,7 @@ th {
     margin-left: 0;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 10px;
   }
 
   .baglantilar a {
@@ -533,4 +534,11 @@ th {
     width: 0px;
     overflow: hidden;
   }
+  .paketler{
+    grid-template-columns: 1fr;
+  }
+  .Turlar h2{
+    font-size: 40px;
+  }
+
 }
