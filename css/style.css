@@ -780,7 +780,7 @@ th {
     }
 
     .hedef img {
-        overflow: hidden;
+        width: 100px;
     }
 
     .aciklama h3 {
@@ -891,7 +891,7 @@ th {
         padding: 25px 18px;
     }
 
-    .iletisim-container {
+    .iletisim-kapsayici {
         flex-direction: column;
         align-items: stretch;
         gap: 25px;
